@@ -1,0 +1,2 @@
+# KeepassXC--flatten-groups-for-easier-adding-Passkeys-to-existing-entries
+WARNING: This will DELETE all yopur existing groups! It will FIRST add a property to each entry in it's advanced tabs, named 'category' and a value with the name of the group the entry is in. Then it will MOVE all entries to the defualt browser extention's group 'KeePassXC-Browser Passwords' and then it will DELETE all groups.
