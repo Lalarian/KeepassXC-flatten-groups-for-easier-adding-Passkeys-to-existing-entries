@@ -5,3 +5,6 @@ The information which group an entry was in will be retained inside it's Categor
 Created by Manus.im
 
 I also had him make a revert script (regroup) which will read the Category properties from each entry, create groups with the given name, move all entries to their group and delete the property.I now also tried this script, and it's working, too.
+
+Requirements:
+python3 and pykeepass which should both be installed from your distribution's repositories.
